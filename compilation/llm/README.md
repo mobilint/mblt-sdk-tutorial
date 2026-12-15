@@ -60,15 +60,15 @@ python compile_model_4bit.py \
 
 ## 3. Prepare the Runtime Model
 
-`prepare_model.py` downloads the runtime files from the Mobilint Hugging Face repository, replaces the model-zoo MXQ with the compiled MXQ specified by `--mxq-path`, and updates its path in `config.json`.
+Both W8 and W4V8 use the configuration files, tokenizer, and embeddings from the `main` branch of `mobilint/Llama-3.2-1B-Instruct-aries-rb`.
+`prepare_model.py` copies the local MXQ specified by `--mxq-path` to the output folder and sets `mxq_path` in `config.json` to the file name.
 
 For W8, run:
 
 ```bash
 python prepare_model.py \
   --mxq-path ./Llama-3.2-1B-Instruct-W8.mxq \
-  --output-folder ./llama-mxq-w8 \
-  --revision W8
+  --output-folder ./llama-mxq-w8
 ```
 
 For W4V8, run:
@@ -76,8 +76,7 @@ For W4V8, run:
 ```bash
 python prepare_model.py \
   --mxq-path ./Llama-3.2-1B-Instruct-W4V8.mxq \
-  --output-folder ./llama-mxq-w4v8 \
-  --revision W4V8
+  --output-folder ./llama-mxq-w4v8
 ```
 
 Continue with the [LLM runtime tutorial](../../runtime/python/llm/README.md).
