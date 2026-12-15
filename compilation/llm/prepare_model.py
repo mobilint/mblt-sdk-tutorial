@@ -39,8 +39,8 @@ if __name__ == "__main__":
     parser = ArgumentParser()
     parser.add_argument("--mxq-path", type=Path, default=Path("./Llama-3.2-1B-Instruct-W8.mxq"))
     parser.add_argument("--output-folder", type=Path, default=Path("./llama-mxq-w8"))
-    parser.add_argument("--model-id", default="mobilint/Llama-3.2-1B-Instruct")
-    parser.add_argument("--revision", default="W8")
+    parser.add_argument("--model-id", default="mobilint/Llama-3.2-1B-Instruct-aries-rb")
+    parser.add_argument("--revision", default="main")
     args = parser.parse_args()
 
     if not args.mxq_path.is_file():

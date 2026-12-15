@@ -54,12 +54,12 @@ For more information, please refer to the [compiler](compilation/README.md) and 
 
 ## Repository Structure
 
-- `compilation/` - Tutorials for compiling models using the Mobilint qbcompiler
-- `runtime/` - Tutorials for running compiled models using the Mobilint qbruntime
-  - `runtime/python/` - Python runtime tutorials
-  - `runtime/cpp/` - C++ cross-compiled runtime tutorials
-- [Utilities](utilities/README.md) - Install and use Mobilint tools to inspect models and profile inference
-- `assets/` - Images and diagrams used in the documentation
+- [`compilation/`](compilation/README.md) - Tutorials for compiling models using the Mobilint qbcompiler
+- [`runtime/`](runtime/README.md) - Tutorials for running compiled models using the Mobilint qbruntime
+  - [`runtime/python/`](runtime/python/README.md) - Python runtime tutorials
+  - [`runtime/cpp/`](runtime/cpp/README.md) - C++ cross-compiled runtime tutorials
+- [`utilities/`](utilities/README.md) - Install and use Mobilint tools to inspect models and profile inference
+- [`assets/`](assets/) - Images and diagrams used in the documentation
 
 ## Support & Issues
 
