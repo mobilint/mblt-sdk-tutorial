@@ -116,7 +116,7 @@ if __name__ == "__main__":
             max_cache_length=max_cache_length,
             max_core_data_length=128,
             calibration=LlmConfig.Attributes.Calibration(use_full_seq_length=True),
-            runtime=LlmConfig.Attributes.Runtime(batch_size=1, npu_core_ids=[0]),
+            runtime=LlmConfig.Attributes.Runtime(batch_size=1),
         ),
     )
 

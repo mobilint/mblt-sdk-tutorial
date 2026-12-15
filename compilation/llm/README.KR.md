@@ -60,15 +60,15 @@ python compile_model_4bit.py \
 
 ## 3. 런타임 모델 준비
 
-`prepare_model.py`는 Mobilint Hugging Face 저장소에서 런타임 파일을 받고, `--mxq-path`로 지정한 컴파일된 MXQ로 모델 저장소의 MXQ를 교체한 뒤 `config.json`의 경로를 갱신합니다.
+W8과 W4V8 모두 `mobilint/Llama-3.2-1B-Instruct-aries-rb` 저장소의 `main` 브랜치에서 설정 파일, 토크나이저, 임베딩을 받습니다.
+`prepare_model.py`는 `--mxq-path`로 지정한 로컬 MXQ를 출력 폴더에 복사하고 `config.json`의 `mxq_path`에 해당 파일명을 기록합니다.
 
 W8은 다음과 같이 실행합니다.
 
 ```bash
 python prepare_model.py \
   --mxq-path ./Llama-3.2-1B-Instruct-W8.mxq \
-  --output-folder ./llama-mxq-w8 \
-  --revision W8
+  --output-folder ./llama-mxq-w8
 ```
 
 W4V8은 다음과 같이 실행합니다.
@@ -76,8 +76,7 @@ W4V8은 다음과 같이 실행합니다.
 ```bash
 python prepare_model.py \
   --mxq-path ./Llama-3.2-1B-Instruct-W4V8.mxq \
-  --output-folder ./llama-mxq-w4v8 \
-  --revision W4V8
+  --output-folder ./llama-mxq-w4v8
 ```
 
 이후 [LLM 런타임 튜토리얼](../../runtime/python/llm/README.KR.md)을 진행합니다.

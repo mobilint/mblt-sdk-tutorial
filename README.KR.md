@@ -52,12 +52,12 @@ Mobilint qb 런타임은 컴파일된 MXQ 모델을 Mobilint NPU에서 실행할
 
 ## 레포지토리 구조
 
-- `compilation/` - Mobilint qb 컴파일러를 사용하여 모델을 컴파일하는 튜토리얼
-- `runtime/` - Mobilint qb 런타임을 사용하여 컴파일된 모델을 실행하는 튜토리얼
-  - `runtime/python/` - Python 런타임 튜토리얼
-  - `runtime/cpp/` - C++ 크로스 컴파일 기반 런타임 튜토리얼
-- [유틸리티](utilities/README.KR.md) - Mobilint 도구 설치, 모델 검사, 추론 프로파일링
-- `assets/` - 문서에 사용되는 이미지 및 다이어그램
+- [`compilation/`](compilation/README.KR.md) - Mobilint qb 컴파일러를 사용하여 모델을 컴파일하는 튜토리얼
+- [`runtime/`](runtime/README.KR.md) - Mobilint qb 런타임을 사용하여 컴파일된 모델을 실행하는 튜토리얼
+  - [`runtime/python/`](runtime/python/README.KR.md) - Python 런타임 튜토리얼
+  - [`runtime/cpp/`](runtime/cpp/README.KR.md) - C++ 크로스 컴파일 기반 런타임 튜토리얼
+- [`utilities/`](utilities/README.KR.md) - Mobilint 도구 설치, 모델 검사, 추론 프로파일링
+- [`assets/`](assets/) - 문서에 사용되는 이미지 및 다이어그램
 
 ## 지원 및 이슈
 
